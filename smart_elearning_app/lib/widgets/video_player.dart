@@ -112,9 +112,7 @@ class _VideoPlayerWidgetState extends State<VideoPlayerWidget> {
 
       // Track actual playback time
       if (isPlaying) {
-        if (_playStartTime == null) {
-          _playStartTime = DateTime.now();
-        }
+        _playStartTime ??= DateTime.now();
       } else {
         if (_playStartTime != null) {
           _playStartTime = null;

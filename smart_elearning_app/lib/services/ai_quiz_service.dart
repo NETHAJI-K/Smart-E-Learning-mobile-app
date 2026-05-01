@@ -242,7 +242,7 @@ Format:
         id: 3,
         question: 'Which of these describes $topic best?',
         options: [
-          desc.length > 60 ? desc.substring(0, 60) : desc,
+          if (desc.length > 60) desc.substring(0, 60) else desc,
           'A completely unrelated concept',
           'A deprecated technology',
           'Only used in research',

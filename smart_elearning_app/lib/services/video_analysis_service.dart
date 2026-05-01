@@ -1,5 +1,5 @@
-import 'dart:convert';
 import 'dart:async';
+import 'dart:convert';
 
 import 'package:flutter/foundation.dart';
 import 'package:http/http.dart' as http;
@@ -32,7 +32,7 @@ class VideoAnalysisService {
     
     // On web, use simpler analysis due to CORS restrictions
     if (kIsWeb) {
-      return await _generateWebFallbackAnalysis(videoTitle, videoDescription);
+      return _generateWebFallbackAnalysis(videoTitle, videoDescription);
     }
 
     try {
